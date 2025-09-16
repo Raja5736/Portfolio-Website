@@ -1,0 +1,21 @@
+nav{
+    background-color: beige;
+    padding: 20px;
+}
+ul{
+    list-style-type: none;
+    overflow: hidden;
+    padding: 10px;
+
+}
+li{
+    float: left;
+    padding-right: 20px;
+}
+li a{
+    display: block;
+    font-size: x-large;
+}
+li a:hover{
+    color: brown;
+}

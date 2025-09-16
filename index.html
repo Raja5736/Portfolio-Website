@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="text-align: center;">
+    <nav>
+        <ul>
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+            <li>
+                <a href="about.html">About</a>
+            </li>
+            <li>
+                <a href="contact.html">Contact</a>
+            </li>
+        </ul>
+    </nav>
+    <h1>Interesting Information</h1>
+    <img src="1.jpeg"><br>
+    <button onclick="tiger()">Read more</button><br>
+    <p id="tiger_info"></p><br>
+    <img src="2.jpeg"><br>
+    <button onclick="bear()">Read more</button><br>
+    <p id="bear_info"></p>
+    
+    <script>
+        function tiger(){
+            document.getElementById("tiger_info").innerHTML="The tiger is the largest cat species in the world, known for its orange coat with black stripes.It is a powerful predator and an excellent swimmer.Tigers are mostly found in forests and grasslands of Asia.Sadly, they are endangered due to habitat loss and poaching."
+
+        }
+        function bear(){
+            document.getElementById("bear_info").innerHTML="Bears are large, strong mammals found in forests, mountains, and tundras.They can stand on two legs and are known for their great sense of smell.Most bears eat both plants and animals, making them omnivores.They hibernate during winter to survive the cold."
+        }
+    </script>
+    
+    
+</body>
+</html>
